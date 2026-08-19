@@ -243,7 +243,7 @@ public class GSinglyLinkedList<T> {
         list.deleteBeforeValue(10);
 
         System.out.println("\n15. Generic String list example:");
-        GenericSinglyLinkedList<String> names = new GenericSinglyLinkedList<>();
+        GSinglyLinkedList<String> names = new GSinglyLinkedList<>();
         names.insertAtHead("Aman");
         names.insertAtTail("Ravi");
         names.insertAfterValue("Aman", "Neha");
